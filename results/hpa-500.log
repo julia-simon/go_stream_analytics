@@ -1,0 +1,26 @@
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+simple-service   Deployment/simple-service   cpu: 124%/70%   2         5         5          92m
+simple-service   Deployment/simple-service   cpu: 121%/70%   2         5         5          92m
+simple-service   Deployment/simple-service   cpu: 36%/70%    2         5         5          93m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         5          94m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         5          98m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         3          98m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         3          99m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         2          100m
+simple-service   Deployment/simple-service   cpu: 3%/70%     2         5         2          107m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         2          108m
+simple-service   Deployment/simple-service   cpu: 3%/70%     2         5         2          111m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         2          112m
+simple-service   Deployment/simple-service   cpu: 3%/70%     2         5         2          117m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         2          118m
+simple-service   Deployment/simple-service   cpu: 3%/70%     2         5         2          122m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         2          123m
+vice   Deployment/simple-service   cpu: 3%/70%     2         5         2          111m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         2          112m
+simple-service   Deployment/simple-service   cpu: 3%/70%     2         5         2          117m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         2          118m
+simple-service   Deployment/simple-service   cpu: 3%/70%     2         5         2          122m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         2          123m
+simple-service   Deployment/simple-service   cpu: 3%/70%     2         5         2          128m
+simple-service   Deployment/simple-service   cpu: 2%/70%     2         5         2          129m
+simple-service   Deployment/simple-service   cpu: 3%/70%     2         5         2          133m

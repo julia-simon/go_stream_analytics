@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: simple-service-config
+  namespace: stream-analytics
+data:
+  ANALYTICS_WINDOW: "50"
+  Z_THRESHOLD: "2"
+  REDIS_HOST: "redis-master.stream-analytics.svc.cluster.local"
+  REDIS_PORT: "6379"

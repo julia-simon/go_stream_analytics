@@ -1,0 +1,57 @@
+# Скриншоты эксперимента
+
+- [Screenshot_1-1.jpg](Screenshot_1-1.jpg) — Окружение Ubuntu до установки Go.
+- [Screenshot_2-1.jpg](Screenshot_2-1.jpg) — Версия Go и успешная сборка.
+- [Screenshot_10.jpg](Screenshot_10.jpg) — Доступность локального Redis.
+- [Screenshot_11.jpg](Screenshot_11.jpg) — Проверка API и чтения Redis.
+- [Screenshot_12.jpg](Screenshot_12.jpg) — Rolling average и z-score.
+- [Screenshot_13.jpg](Screenshot_13.jpg) — Тесты и метрики Prometheus.
+- [Screenshot_17.jpg](Screenshot_17.jpg) — Численные результаты тестов Go.
+- [Screenshot_18.jpg](Screenshot_18.jpg) — Сборка и размер Docker-образа.
+- [Screenshot_19.jpg](Screenshot_19.jpg) — Локальный запуск контейнера.
+- [Screenshot_20.jpg](Screenshot_20.jpg) — HTTP 200 из контейнера.
+- [Screenshot_21.jpg](Screenshot_21.jpg) — Исходные Minikube-профили.
+- [Screenshot_22.jpg](Screenshot_22.jpg) — Создание go-lab.
+- [Screenshot_22-1.jpg](Screenshot_22-1.jpg) — Нода Kubernetes готова.
+- [Screenshot_23.jpg](Screenshot_23.jpg) — Загрузка образа в Minikube.
+- [Screenshot_24.jpg](Screenshot_24.jpg) — Helm Redis и PONG.
+- [Screenshot_25.jpg](Screenshot_25.jpg) — Deployment, pod’ы и Service.
+- [Screenshot_26.jpg](Screenshot_26.jpg) — HTTP 200 через NodePort.
+- [Screenshot_27.jpg](Screenshot_27.jpg) — HTTP 200 через Ingress.
+- [Screenshot_29.jpg](Screenshot_29.jpg) — HPA до нагрузки.
+- [Screenshot_30.jpg](Screenshot_30.jpg) — Установка Prometheus.
+- [Screenshot_31.jpg](Screenshot_31.jpg) — Две наблюдаемые цели Prometheus.
+- [Screenshot_32.jpg](Screenshot_32.jpg) — Установка Grafana.
+- [Screenshot_35.jpg](Screenshot_35.jpg) — Данные Prometheus в Grafana.
+- [Screenshot_37.jpg](Screenshot_37.jpg) — Дашборд HPA до нагрузки.
+- [Screenshot_38.jpg](Screenshot_38.jpg) — Итог пробного Locust.
+- [Screenshot_41.jpg](Screenshot_41.jpg) — Метрики пробного прогона.
+- [Screenshot_43.jpg](Screenshot_43.jpg) — График масштабирования на 500 RPS.
+- [Screenshot_44.jpg](Screenshot_44.jpg) — Метрики пятиминутного теста.
+- [Screenshot_45.jpg](Screenshot_45.jpg) — Журнал увеличения числа реплик.
+- [Screenshot_46.jpg](Screenshot_46.jpg) — CSV пятиминутного прогона.
+- [Screenshot_48.jpg](Screenshot_48.jpg) — Возврат HPA к двум репликам.
+- [Screenshot_58.jpg](Screenshot_58.jpg) — HPA перед тестом на 1000 RPS.
+- [Screenshot_59.jpg](Screenshot_59.jpg) — Метрики начального теста высокой нагрузки.
+- [Screenshot_60.jpg](Screenshot_60.jpg) — Реплики при высокой нагрузке.
+- [Screenshot_61.jpg](Screenshot_61.jpg) — Журнал HPA при высокой нагрузке.
+- [Screenshot_62.jpg](Screenshot_62.jpg) — CSV результата NodePort.
+- [Screenshot_64.jpg](Screenshot_64.jpg) — Распределение CPU с Ingress.
+- [Screenshot_65.jpg](Screenshot_65.jpg) — Классификация ошибок Locust.
+- [Screenshot_66.jpg](Screenshot_66.jpg) — Результат Locust через Ingress.
+- [Screenshot_67.jpg](Screenshot_67.jpg) — Пять pod’ов в тесте после разогрева.
+- [Screenshot_69.jpg](Screenshot_69.jpg) — Результат Locust после разогрева.
+- [Screenshot_71.jpg](Screenshot_71.jpg) — Сбой двух воркеров Locust.
+- [Screenshot_72.jpg](Screenshot_72.jpg) — Первый прогон Vegeta.
+- [Screenshot_73.jpg](Screenshot_73.jpg) — Развёртывание версии 1.1.
+- [Screenshot_74.jpg](Screenshot_74.jpg) — Vegeta для версии 1.1.
+- [Screenshot_75.jpg](Screenshot_75.jpg) — Ошибки 503 по pod’ам.
+- [Screenshot_76.jpg](Screenshot_76.jpg) — Redis после оптимизации.
+- [Screenshot_77.jpg](Screenshot_77.jpg) — 966,22 RPS в Minikube.
+- [Screenshot_78.jpg](Screenshot_78.jpg) — Обновление Prometheus.
+- [Screenshot_79.jpg](Screenshot_79.jpg) — Активный алерт в Alertmanager.
+- [Screenshot_82.jpg](Screenshot_82.jpg) — Профиль CPU.
+- [Screenshot_83.jpg](Screenshot_83.jpg) — 1049,94 RPS локально.
+- [Screenshot_84.jpg](Screenshot_84.jpg) — Политика вытеснения Redis.
+- [Screenshot_85.jpg](Screenshot_85.jpg) — Сборка диагностического режима.
+- [Screenshot_86.jpg](Screenshot_86.jpg) — Сравнение задержки с кэшем и без.

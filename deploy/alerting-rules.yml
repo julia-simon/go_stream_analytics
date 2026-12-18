@@ -1,0 +1,9 @@
+groups:
+  - name: stream-analytics
+    rules:
+      - alert: HighAnomalyRate
+        expr: sum(increase(analytics_anomalies_total{namespace="stream-analytics",app="simple-service"}[1m])) > 5
+        labels:
+          severity: warning
+        annotations:
+          summary: "Более 5 аномалий за минуту"

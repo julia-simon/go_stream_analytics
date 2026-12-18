@@ -1,0 +1,12 @@
+*.exe
+.idea/
+.vscode/
+tmp/
+.bin/
+.venv-load/
+__pycache__/
+*.pyc
+.env
+.env.*
+results/*.bin
+submission-project.tar.gz

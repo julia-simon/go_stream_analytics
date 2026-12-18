@@ -1,0 +1,24 @@
+File: simple-service
+Build ID: 144cea1a6c36988f9b3b5657a42efe59ef05f497
+Type: cpu
+Time: 2026-12-11 16:39:48 UTC
+Duration: 20s, Total samples = 7.75s (38.74%)
+Showing nodes accounting for 5s, 64.52% of 7.75s total
+Dropped 332 nodes (cum <= 0.04s)
+Showing top 15 nodes out of 212
+      flat  flat%   sum%        cum   cum%
+     2.31s 29.81% 29.81%      2.31s 29.81%  internal/runtime/syscall/linux.Syscall6
+     1.62s 20.90% 50.71%      1.62s 20.90%  runtime.futex
+     0.32s  4.13% 54.84%      0.32s  4.13%  runtime.usleep
+     0.19s  2.45% 57.29%      0.19s  2.45%  runtime.write1
+     0.07s   0.9% 58.19%      0.09s  1.16%  runtime.tryDeferToSpanScan
+     0.07s   0.9% 59.10%      0.09s  1.16%  runtime.typePointers.next
+     0.06s  0.77% 59.87%      0.07s   0.9%  runtime.lock2
+     0.05s  0.65% 60.52%      0.24s  3.10%  internal/poll.runtime_pollSetDeadline
+     0.05s  0.65% 61.16%      0.06s  0.77%  runtime.mallocgcSmallScanNoHeaderSC2
+     0.05s  0.65% 61.81%      0.09s  1.16%  runtime.mapaccess2_faststr
+     0.05s  0.65% 62.45%      0.05s  0.65%  time.runtimeNow
+     0.04s  0.52% 62.97%      0.04s  0.52%  indexbytebody
+     0.04s  0.52% 63.48%      0.36s  4.65%  net/textproto.readMIMEHeader
+     0.04s  0.52% 64.00%      0.04s  0.52%  runtime.exitsyscall
+     0.04s  0.52% 64.52%      0.38s  4.90%  runtime.mallocgc

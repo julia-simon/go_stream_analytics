@@ -1,0 +1,11 @@
+# helm install redis bitnami/redis -n stream-analytics -f deploy/helm-redis-values.yaml
+auth:
+  enabled: false
+master:
+  persistence:
+    enabled: false
+  resources:
+    requests:
+      cpu: 50m
+      memory: 64Mi
+architecture: standalone
